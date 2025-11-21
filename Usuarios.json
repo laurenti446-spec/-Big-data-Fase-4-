@@ -1,0 +1,630 @@
+{
+  "nombre": "Ana López",
+  "email": "ana.lopez@ejemplo.com",
+  "direccion_envio": [
+    { 
+      "calle": "Calle Falsa 123", 
+      "ciudad": "Madrid", 
+      "codigo_postal": "28001" 
+    }
+  ],
+  "carrito_compra": [
+    {
+      "producto_id":01,
+      "cantidad": 1,
+      "precio_unitario": 1299.99
+    }
+  ]
+}
+{
+  "nombre": "Juan Pérez",
+  "email": "juan.perez@hotmail.com",
+  "direccion_envio": [
+    { 
+      "calle": "Calle  123 avenida 65", 
+      "ciudad": "Madrid", 
+      "codigo_postal": "28001" 
+    }
+  ],
+  "carrito_compra": [
+    {
+      "producto_id": 02,
+      "cantidad": 4,
+      "precio_unitario": 1356.50
+    }
+  ]
+}
+{
+  "nombre": "María García",
+  "email": "marigarcia@gmail.com",
+  "direccion_envio": [
+    { 
+      "calle": "Avenida Siempre Viva 742", 
+      "ciudad": "Barcelona", 
+      "codigo_postal": "08001" 
+    }
+  ],
+  "carrito_compra": [
+    {
+      "producto_id": 03,
+      "cantidad": 2,
+      "precio_unitario": 599.99
+    }
+  ]
+}
+{
+  "nombre": "Luis Fernández",
+  "email": "luisfer@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo de la Reforma 456", 
+      "ciudad": "Valencia", 
+      "codigo_postal": "46001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 04,
+        "cantidad": 1,
+        "precio_unitario": 899.00
+        }
+    ]   
+}
+{
+  "nombre": "Carmen Ruiz",
+  "email": "carmenruiz11@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Sol 789", 
+      "ciudad": "Sevilla", 
+      "codigo_postal": "41001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 05,
+        "cantidad": 3,
+        "precio_unitario": 299.99
+        }
+    ]   
+}
+{
+  "nombre": "Pedro Sánchez",
+  "email": "pedro123@outlook.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle Mayor 101", 
+      "ciudad": "Bilbao", 
+      "codigo_postal": "48001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 06,
+        "cantidad": 2,
+        "precio_unitario": 749.50
+        }
+    ]
+}
+{
+  "nombre": "Lucía Martínez",
+  "email": "luismart@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida Central 202", 
+      "ciudad": "Granada", 
+      "codigo_postal": "18001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 07,
+        "cantidad": 1,
+        "precio_unitario": 499.99
+        }
+    ]
+}
+{
+  "nombre": "Miguel Torres",
+  "email": "Mige@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de la Luna 303", 
+      "ciudad": "Málaga", 
+      "codigo_postal": "29001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 08,
+        "cantidad": 5,
+        "precio_unitario": 199.99
+        }
+    ]
+}
+{
+  "nombre": "Sofía Hernández",
+  "email": "Sofi23@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo del Parque 404", 
+      "ciudad": "Zaragoza", 
+      "codigo_postal": "50001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 09,
+        "cantidad": 2,
+        "precio_unitario": 349.99
+        }
+    ]   
+}
+{
+  "nombre": "Diego Ramírez",
+  "email": "Dramirez@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Río 505", 
+      "ciudad": "Alicante", 
+      "codigo_postal": "03001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 10,
+        "cantidad": 1,
+        "precio_unitario": 799.00
+        }
+    ]   
+}
+{
+  "nombre": "Elena Gómez",
+  "email": "elenGomez@outlook.com ",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida del Mar 606", 
+      "ciudad": "Córdoba", 
+      "codigo_postal": "14001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 11,
+        "cantidad": 3,
+        "precio_unitario": 259.99
+        }
+    ]
+}
+{
+  "nombre": "Raúl Vázquez",
+  "email": "Rau1576@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de las Flores 707", 
+      "ciudad": "Valladolid", 
+      "codigo_postal": "47001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 12,
+        "cantidad": 2,
+        "precio_unitario": 459.50
+        }
+    ]
+}   
+{
+  "nombre": "Natalia Jiménez",
+  "email": "Nat23@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo de las Estrellas 808", 
+      "ciudad": "Santander", 
+      "codigo_postal": "39001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 22,
+        "cantidad": 1,
+        "precio_unitario": 999.99
+        }
+    ]
+}
+{
+  "nombre": "Fernando Castillo",
+  "email": "fernandadelcastillo123@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Castillo 909", 
+      "ciudad": "Pamplona", 
+      "codigo_postal": "31001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 23,
+        "cantidad": 4,
+        "precio_unitario": 149.99
+        }
+    ]
+}
+{
+  "nombre": "Isabel Moreno",
+  "email": "Isra25@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida de la Libertad 1001", 
+      "ciudad": "Salamanca", 
+      "codigo_postal": "37001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 24,
+        "cantidad": 2,
+        "precio_unitario": 549.50
+        }
+    ]
+}   
+{
+  "nombre": "Javier Alonso",
+  "email": "Javier.aloson14@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Mercado 1102", 
+      "ciudad": "Logroño", 
+      "codigo_postal": "26001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 25,
+        "cantidad": 1,
+        "precio_unitario": 129.99
+        }
+    ]
+}
+{
+  "nombre": "Marta Díaz",
+  "email": "MrDiaz@gmail.com",
+  "direccion_envio": [      
+    { 
+      "calle": "Paseo del Sol 1203", 
+      "ciudad": "Toledo", 
+      "codigo_postal": "45001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 26,
+        "cantidad": 3,
+        "precio_unitario": 399.99
+        }
+    ]   
+}
+{
+  "nombre": "Alberto Vega",
+  "email": "Alber568@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de la Paz 1304", 
+      "ciudad": "Burgos", 
+      "codigo_postal": "09001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 27,
+        "cantidad": 2,
+        "precio_unitario": 699.50
+        }
+    ]
+}
+{
+  "nombre": "Sara Molina",
+  "email": "Sara.molina@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida del Río 1405", 
+      "ciudad": "Almería", 
+      "codigo_postal": "04001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 28,
+        "cantidad": 1,
+        "precio_unitario": 849.99
+        }
+    ]
+}
+{
+  "nombre": "Antonio Rubio",
+  "email": "Anton1587@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de la Montaña 1506", 
+      "ciudad": "Vigo", 
+      "codigo_postal": "36201" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 29,
+        "cantidad": 4,
+        "precio_unitario": 299.99
+        }
+    ]
+}
+{
+  "nombre": "Lucía Santos",
+  "email": "Luci258@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo de la Ciudad 1607", 
+      "ciudad": "Castellón", 
+      "codigo_postal": "12001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 30,
+        "cantidad": 2,
+        "precio_unitario": 459.50
+        }
+    ]
+}
+{
+  "nombre": "Jorge Medina",
+  "email": "Jorge@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Sol 1708", 
+      "ciudad": "Huelva", 
+      "codigo_postal": "21001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 31,
+        "cantidad": 1,
+        "precio_unitario": 599.99
+        }
+    ]
+}
+{
+  "nombre": "Ana Torres",
+  "email": "AN1547@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida del Centro 1809", 
+      "ciudad": "León", 
+      "codigo_postal": "24001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id":20,
+        "cantidad": 3,
+        "precio_unitario": 749.50
+        }
+    ]
+}
+{
+  "nombre": "Carlos Jiménez",
+  "email": "Carlit21@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de la Feria 1901", 
+      "ciudad": "Girona", 
+      "codigo_postal": "17001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 33,
+        "cantidad": 2,
+        "precio_unitario": 899.99
+        }
+    ]
+}
+{
+  "nombre": "Mónica Ruiz",
+  "email": "Moniquita23@outlook.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo de la Playa 2002", 
+      "ciudad": "Ibiza", 
+      "codigo_postal": "07800" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 34,
+        "cantidad": 1,
+        "precio_unitario": 1299.00
+        }
+    ]
+}
+{
+  "nombre": "Raquel Santos",
+  "email": "Raqui@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Mercado 2103", 
+      "ciudad": "San Sebastián", 
+      "codigo_postal": "20001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 35,
+        "cantidad": 2,
+        "precio_unitario": 399.99
+        }
+    ]
+}   
+{
+  "nombre": "Iván Delgado",
+  "email": "Ivanx@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida del Sol 2204", 
+      "ciudad": "Tarragona", 
+      "codigo_postal": "43001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 11
+        "cantidad": 3,
+        "precio_unitario": 549.50
+        }
+    ]
+}
+{
+  "nombre": "Patricia Moreno",
+  "email": "Pti26978@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de la Luz 2305", 
+      "ciudad": "Ciudad Real", 
+      "codigo_postal": "13001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 12,
+        "cantidad": 1,
+        "precio_unitario": 799.99
+        }
+    ]
+}
+{
+  "nombre": "Sergio Campos",
+  "email": "Sergio.campoz12@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo de la Montaña 2406", 
+      "ciudad": "Huesca", 
+      "codigo_postal": "22001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id":13,
+        "cantidad": 2,
+        "precio_unitario": 659.50
+        }
+    ]
+}
+{
+  "nombre": "Verónica Gil",
+  "email": "Vero87@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Parque 2507", 
+      "ciudad": "Segovia", 
+      "codigo_postal": "40001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 14,
+        "cantidad": 1,
+        "precio_unitario": 899.99
+        }
+    ]
+}   
+{
+  "nombre": "Óscar Herrera",
+  "email": "Oscar7845@hotmail.com", 
+    "direccion_envio": [  
+        { 
+        "calle": "Avenida del Río 2608", 
+        "ciudad": "Ourense", 
+        "codigo_postal": "32001" 
+        }
+    ],  
+        "carrito_compra": [
+            {
+            "producto_id":15,
+            "cantidad": 3,
+            "precio_unitario": 749.50
+            }
+        ]
+}
+{
+  "nombre": "Lara Navarro",
+  "email": "Lara.nav2@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle de la Estrella 2709", 
+      "ciudad": "Lugo", 
+      "codigo_postal": "27001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 16,
+        "cantidad": 2,
+        "precio_unitario": 599.99
+        }
+    ]
+}
+{
+  "nombre": "Rubén Castro",
+  "email": "Ruben34@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Paseo del Lago 2801", 
+      "ciudad": "Ávila", 
+      "codigo_postal": "05001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 17,
+        "cantidad": 1,
+        "precio_unitario": 1099.00
+        }
+    ]
+}
+{
+  "nombre": "Elisa Fuentes",
+  "email": "Elis89@gmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Calle del Mirador 2902", 
+      "ciudad": "Álava", 
+      "codigo_postal": "01001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 18,
+        "cantidad": 2,
+        "precio_unitario": 459.50
+        }
+    ]
+}
+{
+  "nombre": "Adrián Molina",
+  "email": "Adri25@hotmail.com",
+  "direccion_envio": [  
+    { 
+      "calle": "Avenida del Sol 3003", 
+      "ciudad": "Melilla", 
+      "codigo_postal": "52001" 
+    }
+  ],  
+    "carrito_compra": [
+        {
+        "producto_id": 19,
+        "cantidad": 3,
+        "precio_unitario": 699.99
+        }
+    ]
+}

@@ -1,0 +1,280 @@
+{
+  "_id": 1,
+  "usuario_id": 1, 
+  "fecha_orden":"2025-11-12",
+  "total": 1499.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id":1,
+      "nombre_copia": "Laptop Ultrabook X1", 
+      "precio_unitario_copia": 1299.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Color", "valor": "Gris Espacial" }
+      ]
+    },
+    {
+      "producto_id": 2,
+      "nombre_copia": "Mouse Inalámbrico",  
+      "precio_unitario_copia": 199.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Calle Falsa 123",
+    "ciudad": "Madrid",
+    "codigo_postal": "28001"
+  }
+}
+{
+  "_id": 2,
+  "usuario_id": 2, 
+  "fecha_orden":"2025-21-12",
+  "total": 1529.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id": 3,
+      "nombre_copia": "parlante Ultrabook X1", 
+      "precio_unitario_copia": 139.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Color", "valor": "Negro" }
+      ]
+    },
+    {
+      "producto_id": 4,
+      "nombre_copia": "Teclado Inalámbrico",  
+      "precio_unitario_copia": 256.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Calle Falsa 123",
+    "ciudad": "Colombia",
+    "codigo_postal": "211025"
+  }
+}
+{
+  "_id": 4,
+  "usuario_id": 4, 
+  "fecha_orden":"2025-15-10",
+  "total": 899.97,
+  "estado": "Procesando",
+  "items": [
+    {
+      "producto_id": 5,
+      "nombre_copia": "Tablet Pro Z10", 
+      "precio_unitario_copia": 299.99,       
+      "cantidad": 3,
+      "atributos_seleccionados": [
+        { "nombre": "Capacidad", "valor": "128GB" },
+        { "nombre": "Color", "valor": "Plateado" }
+      ]
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Avenida Siempre Viva 742",
+    "ciudad": "Barcelona",
+    "codigo_postal": "08001"
+  }
+}
+{
+  "_id": 5,
+  "usuario_id": 5, 
+  "fecha_orden":"2025-05-11",
+  "total": 459.96,
+  "estado": "Entregado",
+  "items": [
+    {
+      "producto_id": 6,
+      "nombre_copia": "Smartwatch S3", 
+      "precio_unitario_copia": 229.98,       
+      "cantidad": 2,
+      "atributos_seleccionados": [
+        { "nombre": "Color", "valor": "Negro" }
+      ] 
+    }
+  ],    
+    "direccion_envio": {
+        "calle": "Calle Luna 456",
+        "ciudad": "Valencia",
+        "codigo_postal": "46001"
+    }
+}
+{
+  "_id": 6,
+  "usuario_id": 6, 
+  "fecha_orden":"2025-20-10",
+  "total": 749.95,
+  "estado": "Cancelado",
+  "items": [
+    {
+      "producto_id": 7,
+      "nombre_copia": "Cámara Digital HD", 
+      "precio_unitario_copia": 749.95,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Resolución", "valor": "24MP" }
+      ] 
+    }
+  ],    
+    "direccion_envio": {
+        "calle": "Avenida del Sol 789",
+        "ciudad": "Sevilla",
+        "codigo_postal": "41001"
+    }
+}
+{
+  "_id": 7,
+  "usuario_id": 7, 
+  "fecha_orden":"2025-11-12",
+  "total": 1499.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id": 8,
+      "nombre_copia": "Aspiradora Robot X1", 
+      "precio_unitario_copia": 895.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Color", "valor": "Gris" }
+      ]
+    },
+    {
+      "producto_id": 9,
+      "nombre_copia": "Audifonos Inalámbricos",  
+      "precio_unitario_copia": 99.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Calle 320 45",
+    "ciudad": "Colombia",
+    "codigo_postal": "20112"
+  }
+}
+{
+  "_id": 8,
+  "usuario_id": 8, 
+  "fecha_orden":"2025-11-12",
+  "total": 1499.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id":9,
+      "nombre_copia": "Smart TV 55 pulgadas", 
+      "precio_unitario_copia": 799.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Resolución", "valor": "4K" }
+      ]
+    },
+    {
+      "producto_id": 10,
+      "nombre_copia": "Barra de Sonido",  
+      "precio_unitario_copia": 299.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Calle Falsa 123",
+    "ciudad": "Madrid",
+    "codigo_postal": "28001"
+  }
+}
+{
+  "_id": 9,
+  "usuario_id": 9, 
+  "fecha_orden":"2025-11-12",
+  "total": 1499.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id": 11,
+      "nombre_copia": "Consola de Videojuegos X", 
+      "precio_unitario_copia": 499.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Edición", "valor": "Estándar" }
+      ]
+    },
+    {
+      "producto_id": 12,
+      "nombre_copia": "Juego de Aventura Z",  
+      "precio_unitario_copia": 59.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Calle Falsa 123",
+    "ciudad": "Madrid",
+    "codigo_postal": "28001"
+  }
+}
+{
+  "_id": 11,
+  "usuario_id": 11, 
+  "fecha_orden":"2025-11-12",
+  "total": 1499.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id": 13,
+      "nombre_copia": "Smartphone Galaxy S20", 
+      "precio_unitario_copia": 999.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Color", "valor": "Azul" } 
+        ]
+    },
+    {
+      "producto_id": 14,
+      "nombre_copia": "Funda Protectora",  
+      "precio_unitario_copia": 29.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+    ],
+    "direccion_envio": {
+        "calle": "Calle 123",
+        "ciudad": "Madrid",
+        "codigo_postal": "28001"
+    }
+}
+{
+  "_id": 13,
+  "usuario_id": 13, 
+  "fecha_orden":"2025-11-12",
+  "total": 1499.98,
+  "estado": "Enviado",
+  "items": [
+    {
+      "producto_id": 15,
+      "nombre_copia": "Laptop Ultrabook X1", 
+      "precio_unitario_copia": 1299.99,       
+      "cantidad": 1,
+      "atributos_seleccionados": [
+        { "nombre": "Color", "valor": "Gris Espacial" }
+      ]
+    },
+    {
+      "producto_id": 16,
+      "nombre_copia": "Mouse Inalámbrico",  
+      "precio_unitario_copia": 199.99,        
+      "cantidad": 1,
+      "atributos_seleccionados": []
+    }
+  ],
+  "direccion_envio": {
+    "calle": "Calle 645",
+    "ciudad": "Argentina",
+    "codigo_postal": "12589"
+  }
+}

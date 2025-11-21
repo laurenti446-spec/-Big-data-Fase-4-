@@ -1,0 +1,302 @@
+{  
+  "nombre": "Laptop Ultrabook X1",
+  "descripcion": "La última generación de portátiles ligeros.",
+  "precio": 1229000,
+  "stock": 45,
+  "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 5, 
+      "comentario": "Excelente rendimiento.",
+      "fecha": "2025-10-01"
+    }
+    
+  ]
+}
+{
+  "nombre": "Aspiradora Xiomi mini roboot",
+  "descripcion": "Potencia de succion 144 Vatios",
+  "precio": 2339000,
+  "stock": 50,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 5, 
+      "comentario": "De Buenas calidad ",
+      "fecha": "2025-05-20"
+    }
+    
+  ]
+}
+
+{
+  "nombre": "Horno micorondas Kalley",
+  "descripcion": "Tamaño de Alto 25.9cm,Ancho 44cm",
+  "precio": 264900,
+  "stock": 100,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2025-01-15"
+    }
+    
+  ]
+}
+{
+  "nombre": "Olla multifuncional Kalley ",
+  "descripcion": "Capacidad de 5 litros",
+  "precio": 299900,
+  "stock": 250,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.3, 
+      "comentario": "Eficiente.",
+      "fecha": "2025-01-29"
+    }
+    
+  ]
+}
+{
+  "nombre": "Licuadora Oster clasica",
+  "descripcion": "Capacidad de 1.25 litros ",
+  "precio": 309900,
+  "stock": 450,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2024-03-28"
+    }
+    
+  ]
+}
+{
+  "nombre": "Plancha cabello remington",
+  "descripcion": "Temperatura maxima 230 grados centigrados",
+  "precio": 280000,
+  "stock": 80,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4, 
+      "comentario": "Funcional.",
+      "fecha": "2024-11-12"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Horno micorondas Kalley",
+  "descripcion": "Tamaño de Alto 25.9cm,Ancho 44cm",
+  "precio": 264900,
+  "stock": 100,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2025-01-15"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Multiestilizador Dyson ",
+  "descripcion": "Cuenta con 3 velocidades",
+  "precio":3929900,
+  "stock": 20,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 5, 
+      "comentario": "cumple con lo recoemndado.",
+      "fecha": "2025-11-15"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Computador all in one HP",
+  "descripcion": "Computador de escritorio",
+  "precio": 2489030,
+  "stock": 30,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 5, 
+      "comentario": "Muy bueno.",
+      "fecha": "2024-12-28"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Tablet lenovo 11 pulgadas",
+  "descripcion": "cuenta con camara frontal y posterior",
+  "precio": 859030,
+  "stock": 15,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 5, 
+      "comentario": "funcional con las caracteristicas.",
+      "fecha": "2025-02-10"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Monitor Hp23.8pulgadas",
+  "descripcion": "Velocidad de respuesta 5 milisegundos",
+  "precio": 479900,
+  "stock": 25,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Bien.",
+      "fecha": "2025-01-15"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Combo Hp inhalambrico",
+  "descripcion": "Teclado + Mouse",
+  "precio": 99900,
+  "stock": 100,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2024-06-10"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Audifonos de diadema",
+  "descripcion": "Cancelacion de ruido gaming",
+  "precio": 549900,
+  "stock": 50,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2025-05-15"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "UPS interactiva  Forza 1000VA",
+  "descripcion": "Capacidad maxima 500watts",
+  "precio": 399900,
+  "stock": 10,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.7, 
+      "comentario": "Funcional.",
+      "fecha": "2025-01-01"
+    }
+    
+  ]
+}
+
+{ 
+  "nombre": "Disco duro adata",
+  "descripcion": "velocidad de escritura 5400Mbps",
+  "precio": 439900,
+  "stock": 32,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2025-01-15"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Mouse KLIP X TREME",
+  "descripcion": "Plug and play",
+  "precio": 89900,
+  "stock": 100,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2025-01-25"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Apple pencil ",
+  "descripcion": "Segunda generacion",
+  "precio": 512900,
+  "stock": 5,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.9, 
+      "comentario": "Muy bueno.",
+      "fecha": "2025-07-15"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Teclado Logitech",
+  "descripcion": "conexion inalambrica",
+  "precio": 189900,
+  "stock": 100,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 5, 
+      "comentario": "Bueno.",
+      "fecha": "2025-10-18"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Base refrigerante",
+  "descripcion": "Ajuste de altura",
+  "precio": 64900,
+  "stock": 150,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.7, 
+      "comentario": "Excelente.",
+      "fecha": "2025-04-22"
+    }
+    
+  ]
+}
+{ 
+  "nombre": "Tv TCL 55 pulgadas",
+  "descripcion": "Medidas de Alto 71.9cm,Ancho 122.6cm",
+  "precio": 1649900,
+  "stock": 110,
+    "valoraciones": [
+    { 
+      "usuario_id": "",
+      "puntuacion": 4.7, 
+      "comentario": "Muy bueno.",
+      "fecha": "2024-03-11"
+    }
+    
+  ]
+}
